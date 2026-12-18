@@ -1,0 +1,10 @@
+output/
+sources/
+render/
+__pycache__/
+build_resume.py
+*.pdf
+*.docx
+*.png
+*.ps1
+*.py
