@@ -8,3 +8,7 @@ build_resume.py
 *.png
 *.ps1
 *.py
+!output/
+output/*
+!output/*_R5.pdf
+!output/*_R5.docx
